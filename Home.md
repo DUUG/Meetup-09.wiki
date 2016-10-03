@@ -8,7 +8,7 @@ During Duug#9, Giovanni Campo gave an amazing speech about Garbage Collector and
 
 Alessandro Orlandi, spoke us about how to develop an Virtual tour application using Unity 3D. You can find the slides here:
 
-[[ https://raw.githubusercontent.com/DUUG/Meetup-09/master/Materials/PresentationImgs/Alessandro%20Orlandi%20-%20AnticaAquileia3D.png | height = 150px ]]
+[[ https://raw.githubusercontent.com/DUUG/Meetup-09/master/Materials/PresentationImgs/Alessandro%20Orlandi%20-%20AnticaAquileia3D.png | height = 200px ]]
 
 
 
